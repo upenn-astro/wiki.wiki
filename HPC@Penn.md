@@ -120,3 +120,28 @@ May be outdated.
 # Jupyter notebooks on GPC2 compute nodes
 
 Moved [tutorial here](https://docs.google.com/document/d/1_4pqEbn8G8sN-gAfdxrXpL7obYb1ghIuuOSPlwJBqKc/edit?usp=sharing) (requires Penn SAS login).
+
+# Mat's Storage
+
+Mat's group will use the following disks:
+```
+/data5
+/data6
+/data7
+```
+
+Let's use `/data7` as temporary scratch space. Create a folder there with your username. Then use that directory as a staging space for all your temporary work.
+
+Let's use `/data5` and `/data6` as a shared archive for all useful data, e.g. Mat will sync Planck and ACT data there.  If you would like to store something there that is widely useful, please consult with Mat first.
+
+# Robyn's Storage
+
+Robyn's group will use the following:
+```
+/data9
+/data10
+/data11
+/data12
+/data13
+/data14
+```
