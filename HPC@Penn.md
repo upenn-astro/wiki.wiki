@@ -100,16 +100,6 @@ Currently, nodes 43 - 52 are dedicated to Mat's group and are configured with
 1.7 TB scratch (note: list path when found)
 ```
 
-Mat’s group has the following large spaces:
-
-```
-/data5 : 91 TB
-/data6 : 91 TB
-/data7 : 91 TB
-```
-
-Use these to store large permanent-ish shared data-sets like ACT, Planck and LSS data.
-
 # GPC official documentation
 
 May be outdated.
@@ -125,9 +115,9 @@ Moved [tutorial here](https://docs.google.com/document/d/1_4pqEbn8G8sN-gAfdxrXpL
 
 Mat's group will use the following disks:
 ```
-/data5
-/data6
-/data7
+/data5: 91 TB
+/data6: 91 TB
+/data7: 91 TB
 ```
 
 Let's use `/data7` as temporary scratch space. Create a folder there with your username. Then use that directory as a staging space for all your temporary work.
