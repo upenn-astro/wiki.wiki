@@ -65,6 +65,8 @@ mpirun -np 8 python -c 'from mpi4py import MPI ; comm = MPI.COMM_WORLD ; rank = 
 This should print integers 0 to 7 inclusive, in a non-deterministic order.
 This may hang or crash; we have had issues with running MPI on the clusters in the past.
 
+If using 2 or less processes with `mpirun`, make sure to add the flag ```--bind-to none``` to make sure your MPI-enabled SLURM job uses all available threads on your node(s). See the [mpirun documentation here](https://www.open-mpi.org/doc/v3.0/man1/mpirun.1.php) for more information on this detail.
+
 # Architecture on SLURM
 
 * Each node has 64 CPU cores with a hyperthreading factor of 2, leading to 128 virtual cores.
