@@ -69,8 +69,9 @@ This may hang or crash; we have had issues with running MPI on the clusters in t
 * Each node has 64 CPU cores with a hyperthreading factor of 2, leading to 128 virtual cores.
 * To match hyperthreading to the physical configuration, use ```OMP_NUM_THREADS=2``` (verify that this works!)
 
-# Specifications
+# Specifications and partitions
 
+Partitions:
 * Mat's group: ```mathm_compute```
 * Robyn's group: ```sanderson_compute```
 
@@ -99,6 +100,14 @@ Currently, nodes 43 - 52 are dedicated to Mat's group and are configured with
 1TB RAM
 1.7 TB scratch (note: list path when found)
 ```
+
+Some of the above info can be gleaned from
+```
+sinfo --all
+```
+
+If Mat's or Robyn's partitions are oversubscribed, you can try `gpc2_compute`.
+
 
 # GPC official documentation
 
