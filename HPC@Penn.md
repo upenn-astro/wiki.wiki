@@ -111,6 +111,25 @@ sinfo --all
 
 If Mat's or Robyn's partitions are oversubscribed, you can try `gpc2_compute`.
 
+Mat's compute node specification:
+* Number of physical cores: 64
+* Number of threads: 128
+* Memory : 1 TB
+* Number of nodes : 10
+* Node numbers : 43 - 52
+* Each node has 2x AMD EPYC 7543 16-core/32-thread @ 2.8 GHz
+
+Mat's GPU node specification:
+* Number of physical cores: 64
+* Number of threads: 128
+* GPUs : 2x Nvidia Ampere A40
+* GPU memory : 48 GB each
+* Memory : 512 TB
+* Number of nodes : 1
+* Node number: ??
+* Node has 2x AMD EPYC 7343 16-core/32-thread @ 3.2 GHz
+ 
+
 
 # GPC official documentation
 
