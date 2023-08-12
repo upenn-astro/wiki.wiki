@@ -116,7 +116,7 @@ Mat's compute node specification:
 * Number of threads: 128
 * Memory : 1 TB
 * Number of nodes : 10
-* Node numbers : 43 - 52
+* Node names : node43 - node52
 * Each node has 2x AMD EPYC 7543 16-core/32-thread @ 2.8 GHz
 
 Mat's GPU node specification:
@@ -126,7 +126,7 @@ Mat's GPU node specification:
 * GPU memory : 48 GB each
 * Memory : 512 TB
 * Number of nodes : 1
-* Node number: ??
+* Node name: node53
 * Node has 2x AMD EPYC 7343 16-core/32-thread @ 3.2 GHz
  
 
