@@ -1,2 +1,2 @@
-* [Blog post about ways that git can help you improve your code hygiene](https://mikkel.ca/blog/git-is-my-buddy-effective-solo-developer/) (h/t Mike Jarvis)
-* [A game that helps you develop your skills using Unix-like shells](https://github.com/phyver/GameShell/)
+* Git: [Blog post about ways that git can help you improve your code hygiene](https://mikkel.ca/blog/git-is-my-buddy-effective-solo-developer/) (h/t Mike Jarvis)
+* Unix: [A game that helps you develop your skills using Unix-like shells](https://github.com/phyver/GameShell/)
