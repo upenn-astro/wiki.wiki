@@ -47,12 +47,27 @@ If you would like to use a second Anaconda environment with different packages i
 
 ```conda activate --stack <second env name>```
 
-4. Get a (single) interactive node.
+# Interactive nodes
 
 ```
 salloc -p <partition name> -N 1 --exclusive srun --pty bash
 ```
-(subject to change)
+
+will log you into an interactive node. However, your SSH agent will not be forwarded with this, so you may not be able to authenticate certain things like Github.
+
+To allow SSH agent forwarding, first request a node:
+
+```
+salloc --partition=<partition name> --nodes=1 --exclusive
+```
+
+Then log in to the node you have been assigned based on the output of `salloc`. e.g. if you have been assigned `node46`, the output will read `salloc: Nodes node46 are ready for job`.
+
+```
+ssh -A <node name>
+```
+
+
 
 # Running MPI
 
