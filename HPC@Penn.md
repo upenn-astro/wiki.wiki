@@ -181,3 +181,11 @@ Robyn's group will use the following:
 /data13
 /data14
 ```
+# GPU Nodes
+
+On an interactive GPU node, you can run
+```
+nvidia-smi
+```
+
+to get info on GPU usage.
