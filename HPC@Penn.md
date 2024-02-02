@@ -90,8 +90,8 @@ If using 2 or less processes with `mpirun`, make sure to add the flag ```--bind-
 # Specifications and partitions
 
 Partitions:
-* Mat's group: ```mathm_compute```
-* Robyn's group: ```sanderson_compute```
+* Mat's group: ```mathm_compute``` (QOS: ```mathm```)
+* Robyn's group: ```sanderson_compute``` (QOS: ```sanderson```, ```sanderson_longrun```, ```sanderson_dev```)
 
 From Kyle:
 ```
