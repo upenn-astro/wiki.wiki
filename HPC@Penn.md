@@ -36,7 +36,7 @@ If you would like to use OpenMPI, either add this line to the end of `~/.bashrc`
 
 ```conda activate base-mpi-py310```
 
-or if using `anaconda/2019.10`:
+or if using `miniconda`:
 
 ```conda activate /usr/global/miniconda/22.11.1/envs/intel-mpi-py310```
 
