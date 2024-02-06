@@ -15,11 +15,8 @@ Here are some useful modules to load in your `~/.bashrc` file:
 module load gcc                                                                                               	 
 module load git                                                                                 	 
 module load automake/1.16.5                                                                                   	 
-module load cfitsio/4.2.0                                                                                     	 
 module load fftw/3.3.10                                                                                       	 
-module load blas/3.11.0                                                                                       	 
-module load gsl/2.7                                                                                           	 
-module load lapack/3.11.0                                                                                     	 
+module add cfitsio/4.3.1
 module load slurm/current
 ``` 
 
