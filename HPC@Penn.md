@@ -154,6 +154,10 @@ May be outdated.
 
 Moved [tutorial here](https://docs.google.com/document/d/1_4pqEbn8G8sN-gAfdxrXpL7obYb1ghIuuOSPlwJBqKc/edit?usp=sharing) (requires Penn SAS login).
 
+# Visual Studio Code on an interactive node
+
+See [here](https://stackoverflow.com/a/66389686).
+
 # Mat's Storage
 
 Mat's group will use the following disks:
