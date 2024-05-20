@@ -169,7 +169,7 @@ Mat's group will use the following disks:
 
 Let's use `/data7` as temporary scratch space. Create a folder there with your username. Then use that directory as a staging space for all your temporary work.
 
-Let's use `/data5` and `/data6` as a shared archive for all useful data, e.g. Mat will sync Planck and ACT data there.  If you would like to store something there that is widely useful, please consult with Mat first.
+Let's use `/data5` and `/data6` as a shared archive for all useful data, e.g. Mat will sync Planck and ACT data there.  If you would like to store something there that is widely useful, please consult with Mat first.  Anything you put in /data5 and /data6 should have `mathm-users` group ownership with group read+write permissions.
 
 # Robyn's Storage
 
