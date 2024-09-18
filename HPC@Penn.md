@@ -64,6 +64,13 @@ Then log in to the node you have been assigned based on the output of `salloc`. 
 ssh -A <node name>
 ```
 
+The partition name can be `mathm_compute` or `sanderson_compute` depending on whether you are in Mat or Robyn's groups, respectively.  If nodes aren't available, you can also instead use the `low` quality-of-service (QOS) instead of those partitions, to access wider GPC resources:
+
+```
+salloc -q low -N 1 --exclusive srun --pty bash
+```
+
+though note that your jobs could be killed on this low priority service.
 
 
 # Running MPI
