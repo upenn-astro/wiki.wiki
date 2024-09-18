@@ -12,7 +12,6 @@ Some form of two-factor authentication associated with your PennKey will be requ
 Here are some useful modules to load in your `~/.bashrc` file:
 
 ```
-module load gcc                                                                                               	 
 module load git                                                                                 	 
 module load automake/1.16.5                                                                                   	 
 module load fftw/3.3.10                                                                                       	 
