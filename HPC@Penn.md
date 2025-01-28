@@ -142,7 +142,7 @@ Mat's GPU node specification:
 * Number of threads: 128
 * GPUs : 2x Nvidia Ampere A40
 * GPU memory : 48 GB each
-* Memory : 512 TB
+* Memory : 512 GB
 * Number of nodes : 1
 * Node name: node53
 * Node has 2x AMD EPYC 7343 16-core/32-thread @ 3.2 GHz
