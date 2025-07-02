@@ -12,14 +12,12 @@ Some form of two-factor authentication associated with your PennKey will be requ
 Here are some useful modules to load in your `~/.bashrc` file:
 
 ```
-module load git                                                                                 	 
-module load automake/1.16.5                                                                                   	 
-module load fftw/3.3.10                                                                                       	 
-module add cfitsio/4.3.1
-module load slurm/current
+module load fftw                                                                                                                                              
+module load cfitsio                                                                                                                                           
+module load gsl                                                                                                                                               
+module load blas                                                                                                                                              
+module load lapack
 ``` 
-
-The last line is especially important if your allocation is located on the `mathm_compute` or `sanderson_compute` partitions. Without it you won't be able to use most SLURM functionalities!
 
 If you need `anaconda`, you can either use ```module load miniconda/22.11.1``` or ```module load anaconda/2019.10``` and put that into your `~/.bashrc`. Use the former if you don't have a reason to use the latter.
 
@@ -45,13 +43,7 @@ If you would like to use a second Anaconda environment with different packages i
 
 # Interactive nodes
 
-```
-salloc -p <partition name> -N 1 --exclusive srun --pty bash
-```
-
-will log you into an interactive node. However, your SSH agent will not be forwarded with this, so you may not be able to authenticate certain things like Github.
-
-To allow SSH agent forwarding, first request a node:
+First, request a node:
 
 ```
 salloc --partition=<partition name> --nodes=1 --exclusive
@@ -66,7 +58,7 @@ ssh -A <node name>
 The partition name can be `mathm_compute` or `sanderson_compute` depending on whether you are in Mat or Robyn's groups, respectively.  If nodes aren't available, you can also instead use the `low` quality-of-service (QOS) instead of those partitions, to access wider GPC resources:
 
 ```
-salloc -q low -N 1 --exclusive srun --pty bash
+salloc --q low --nodes=1 --exclusive
 ```
 
 though note that your jobs could be killed on this low priority service.
