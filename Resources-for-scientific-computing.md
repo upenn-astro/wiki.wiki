@@ -1,4 +1,6 @@
-* Git: [Blog post about ways that git can help you improve your code hygiene](https://mikkel.ca/blog/git-is-my-buddy-effective-solo-developer/) (h/t Mike Jarvis)
+* Git: 
+  * [Interactive git tutorial](https://learngitbranching.js.org/)
+  * [Blog post about ways that git can help you improve your code hygiene](https://mikkel.ca/blog/git-is-my-buddy-effective-solo-developer/) (h/t Mike Jarvis)
 * Unix
   * [A game that helps you develop your skills using Unix-like shells](https://github.com/phyver/GameShell/)
   * tmux, persistent remote sessions and terminal history through the keyboard
@@ -8,7 +10,8 @@
   * ruff, for linting and formatting
   * ty, for type checking
   * pyinstrument, for profiling
-  * socolors, for quick setting matplotlib settings
+  * socolors, for quick setting matplotlib colors and matching journal styles
+  * h5glance, to take a quick peek at HDF5 files
   * [VSCode: turn a python script into a notebook](https://code.visualstudio.com/docs/python/jupyter-support-py)
 * General
   * OpenTelemetry, for live data on script performance
